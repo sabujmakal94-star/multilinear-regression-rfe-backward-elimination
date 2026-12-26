@@ -1,0 +1,57 @@
+{
+  "dataset_shape": [
+    1200,
+    12
+  ],
+  "train_size": 960,
+  "test_size": 240,
+  "all_features_count": 12,
+  "backward_elimination": {
+    "selected_features": [
+      "rd_spend",
+      "marketing_spend",
+      "customer_retention_pct",
+      "active_enterprise_clients",
+      "years_operating",
+      "region_Europe",
+      "region_North America"
+    ],
+    "num_features": 7,
+    "metrics": {
+      "rmse": 7102.624,
+      "mae": 5857.725,
+      "r2": 0.9827,
+      "adjusted_r2": 0.98218
+    },
+    "ols_adj_r2_train": 0.98138
+  },
+  "rfe": {
+    "optimal_num_features_rfecv": 9,
+    "selected_features": [
+      "rd_spend",
+      "marketing_spend",
+      "customer_retention_pct",
+      "active_enterprise_clients",
+      "years_operating",
+      "admin_misc_fee",
+      "collinear_rd_proxy",
+      "region_Europe",
+      "region_North America"
+    ],
+    "metrics": {
+      "rmse": 7098.211,
+      "mae": 5851.782,
+      "r2": 0.98273,
+      "adjusted_r2": 0.98205
+    }
+  },
+  "full_baseline": {
+    "num_features": 12,
+    "metrics": {
+      "rmse": 7098.046,
+      "mae": 5858.508,
+      "r2": 0.98273,
+      "adjusted_r2": 0.98181
+    }
+  }
+}

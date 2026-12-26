@@ -1,0 +1,13 @@
+feature,rfe_rank,selected_by_rfe,selected_by_backward_elim
+rd_spend,1,True,True
+marketing_spend,1,True,True
+customer_retention_pct,1,True,True
+active_enterprise_clients,1,True,True
+years_operating,1,True,True
+admin_misc_fee,1,True,False
+region_Europe,1,True,True
+collinear_rd_proxy,1,True,False
+region_North America,1,True,True
+office_plant_count,2,False,False
+random_audit_code,3,False,False
+newsletter_font_id,4,False,False

@@ -1,0 +1,7 @@
+step,num_features,candidate_removed,max_p_value,adj_r2,aic,bic
+0,12,newsletter_font_id,0.552919,0.981363,19935.5,19998.77
+1,11,random_audit_code,0.489142,0.981376,19933.86,19992.26
+2,10,office_plant_count,0.446086,0.981386,19932.34,19985.88
+3,9,collinear_rd_proxy,0.340471,0.981394,19930.93,19979.6
+4,8,admin_misc_fee,0.164331,0.981396,19929.85,19973.65
+5,7,None (converged),0.0,0.981378,19929.8,19968.74
